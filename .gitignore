@@ -1,0 +1,17 @@
+# Ignorar ambiente virtual
+venv/
+
+# Ignorar drivers (binários)
+drivers/
+
+# Ignorar dados (CSVs gerados)
+src/data/
+
+# Ignorar arquivos Python compilados
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignorar logs ou outros arquivos temporários
+*.log
