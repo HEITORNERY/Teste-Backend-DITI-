@@ -1,0 +1,24 @@
+# Licença de Visualização e Estudo Apenas
+
+Copyright (c) 2025 Heitor Nery Viana
+
+Todos os direitos reservados.
+
+## Termos de Uso
+Este projeto, incluindo todo o código, documentação e materiais associados, é fornecido exclusivamente para fins de visualização e aprendizado. Você pode:
+
+- Visualizar o código-fonte e a documentação.
+- Estudar o projeto para fins educacionais e aprender com sua estrutura, lógica e implementação.
+
+Você **não pode**:
+
+- Copiar, reproduzir, distribuir, modificar, ou criar trabalhos derivados baseados neste projeto.
+- Usar o código ou qualquer parte dele em outros projetos, sejam comerciais ou não comerciais, sem permissão explícita por escrito do autor.
+- Redistribuir este projeto ou seus componentes, total ou parcialmente, sob qualquer forma.
+
+## Condições
+- Qualquer uso além da visualização e estudo requer a autorização prévia e por escrito do autor (contato: joseheitorneryviana@gmail.com).
+- O autor não se responsabiliza por quaisquer danos ou perdas resultantes do uso deste projeto, mesmo que permitido dentro dos limites desta licença.
+
+## Agradecimentos
+Este projeto foi desenvolvido com suporte da IA Grok 3 da xAI. Agradecimentos à comunidade que incentiva o aprendizado através da visualização de código.

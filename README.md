@@ -30,36 +30,42 @@ O esquema final inclui as colunas: `uf`, `municipio`, `mes`, `consumo`, `produca
 ```bash
 git clone https://github.com/HEITORNERY/Teste-Backend-DITI-.git
 cd Teste-Backend-DITI
-
+```
 
 2. **Crie e ative um ambiente virtual** (opcional, mas recomendado):
 ```bash
 python -m venv venv
 venv\Scripts\activate
+```
 
 3. **Instale as dependências**:
 ```bash
 pip install requests beautifulsoup4 pandas psycopg2-binary selenium
+```
 
 4. **Execute o scraping**:
 ```bash
 python src/scrape_dados.py
+```
 - Baixa os CSVs para `src/data/`.
 
 5. **Execute a harmonização**:
 ```bash
 python src/armazenar_dados.py
+```
 - Gera `src/data/dados_harmonizados.csv`.
 
 6. **Execute o armazenamento**:
 ```bash
 python src/armazenar_dados.py
+```
 - Armazena os dados no PostgreSQL. Ajuste a senha em password no script para a senha do PostgreSQL da sua máquina.
 
 7. **Verifique os dados**:
 - No pgAdmin, conecte-se ao banco `desafio_diti` e execute:
 ```bash
 SELECT * FROM cisternas LIMIT 10;
+```
 
 ## Observações
 - O scraping usa Selenium e ChromeDriver; ajuste os seletores ou o caminho do driver se necessário.
